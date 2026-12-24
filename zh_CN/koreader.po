@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KOReader\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 23:04+0000\n"
+"POT-Creation-Date: 2026-12-24 10:09+0000\n"
 "PO-Revision-Date: 2026-12-19 11:59+0000\n"
 "Last-Translator: gswang <gswang@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -427,7 +427,7 @@ msgstr[0] "%1 个文件没有被复制"
 #: frontend/ui/widget/progressbardialog.lua:272
 #: frontend/ui/widget/sortwidget.lua:587 frontend/ui/widget/textviewer.lua:281
 #: frontend/ui/widget/textviewer.lua:683 frontend/ui/widget/touchmenu.lua:1407
-#: plugins/SSH.koplugin/main.lua:253
+#: plugins/SSH.koplugin/main.lua:254 plugins/SSH.koplugin/main.lua:289
 #: plugins/archiveviewer.koplugin/main.lua:251
 #: plugins/autowarmth.koplugin/main.lua:829
 #: plugins/autowarmth.koplugin/main.lua:1131
@@ -857,7 +857,8 @@ msgstr "编辑书籍元数据："
 #: frontend/ui/widget/bookmarkbrowser.lua:2225
 #: frontend/ui/widget/inputdialog.lua:964
 #: frontend/ui/widget/inputdialog.lua:1017 frontend/ui/widget/inputtext.lua:502
-#: frontend/ui/widget/sortwidget.lua:607 plugins/SSH.koplugin/main.lua:260
+#: frontend/ui/widget/sortwidget.lua:607 plugins/SSH.koplugin/main.lua:261
+#: plugins/SSH.koplugin/main.lua:296
 #: plugins/cloudstorage.koplugin/providers/dropbox.lua:492
 #: plugins/cloudstorage.koplugin/providers/ftp.lua:319
 #: plugins/cloudstorage.koplugin/providers/webdav.lua:318
@@ -14031,7 +14032,7 @@ msgid "Already connected."
 msgstr "已经连接了。"
 
 #: frontend/ui/network/networklistener.lua:239
-#: plugins/SSH.koplugin/main.lua:119
+#: plugins/SSH.koplugin/main.lua:120
 msgid "Could not retrieve network info."
 msgstr "未能获取网络信息。"
 
@@ -17322,12 +17323,12 @@ msgstr "SSH"
 msgid "Connect and transfer files to the device using SSH."
 msgstr "使用 SSH 连接并传送文件至设备。"
 
-#: plugins/SSH.koplugin/main.lua:50
+#: plugins/SSH.koplugin/main.lua:51
 msgid "%1 on"
 msgstr "%1 已开启"
 
 #. @translators: %1 is the SSH port, %2 is the network info.
-#: plugins/SSH.koplugin/main.lua:117
+#: plugins/SSH.koplugin/main.lua:118
 msgid ""
 "SSH server started.\n"
 "\n"
@@ -17339,46 +17340,59 @@ msgstr ""
 "SSH 端口：%1\n"
 "%2"
 
-#: plugins/SSH.koplugin/main.lua:125
+#: plugins/SSH.koplugin/main.lua:126
 msgid "Failed to start SSH server."
 msgstr "启动 SSH 服务器失败。"
 
-#: plugins/SSH.koplugin/main.lua:210
+#: plugins/SSH.koplugin/main.lua:211
 msgid "SSH server forcefully stopped."
 msgstr "SSH 服务器被强制停止。"
 
-#: plugins/SSH.koplugin/main.lua:219
+#: plugins/SSH.koplugin/main.lua:220
 msgid ""
 "SSH server is still shutting down… Active connections may remain until they "
 "are closed."
 msgstr "SSH 服务器仍在关闭中… 活跃连接可能保持到被关闭为止。"
 
-#: plugins/SSH.koplugin/main.lua:229
+#: plugins/SSH.koplugin/main.lua:230
 msgid "SSH server stopped."
 msgstr "SSH 服务器已停止。"
 
-#: plugins/SSH.koplugin/main.lua:230
+#: plugins/SSH.koplugin/main.lua:231
 msgid ""
 "SSH server stopped. Any active connections remain until they are closed."
 msgstr "SSH 服务器已停止。任何活跃连接将保持到被关闭为止。"
 
-#: plugins/SSH.koplugin/main.lua:246
+#: plugins/SSH.koplugin/main.lua:247
 msgid "Choose SSH port"
 msgstr "选择 SSH 端口"
 
-#: plugins/SSH.koplugin/main.lua:302 plugins/SSH.koplugin/main.lua:311
+#: plugins/SSH.koplugin/main.lua:282
+#, fuzzy
+msgid "Choose SSH bind IP"
+msgstr "选择 SSH 端口"
+
+#: plugins/SSH.koplugin/main.lua:336 plugins/SSH.koplugin/main.lua:345
 msgid "SSH server"
 msgstr "SSH 服务器"
 
-#: plugins/SSH.koplugin/main.lua:324
+#: plugins/SSH.koplugin/main.lua:358
 msgid "SSH port: %1"
 msgstr "SSH 端口：%1"
 
-#: plugins/SSH.koplugin/main.lua:333
+#: plugins/SSH.koplugin/main.lua:368
+msgid "All interfaces (0.0.0.0)"
+msgstr ""
+
+#: plugins/SSH.koplugin/main.lua:369
+msgid "SSH bind IP: %1"
+msgstr ""
+
+#: plugins/SSH.koplugin/main.lua:378
 msgid "SSH public key"
 msgstr "SSH 公钥"
 
-#: plugins/SSH.koplugin/main.lua:339
+#: plugins/SSH.koplugin/main.lua:384
 msgid ""
 "Put your public SSH keys in\n"
 "%1"
@@ -17386,23 +17400,23 @@ msgstr ""
 "将你的 SSH 公钥放在\n"
 " %1"
 
-#: plugins/SSH.koplugin/main.lua:346
+#: plugins/SSH.koplugin/main.lua:391
 msgid "Login with key only (SECURE, public key required)"
 msgstr "仅允许公钥登录（安全）"
 
-#: plugins/SSH.koplugin/main.lua:360
+#: plugins/SSH.koplugin/main.lua:405
 msgid "Login without password (DANGEROUS)"
 msgstr "无密码登录（危险）"
 
-#: plugins/SSH.koplugin/main.lua:373
+#: plugins/SSH.koplugin/main.lua:418
 msgid "Start SSH server with KOReader"
 msgstr "随 KOReader 启动 SSH 服务器"
 
-#: plugins/SSH.koplugin/main.lua:383
+#: plugins/SSH.koplugin/main.lua:428
 msgid "Force close all connections on stop"
 msgstr "停止时强制关闭所有连接"
 
-#: plugins/SSH.koplugin/main.lua:384
+#: plugins/SSH.koplugin/main.lua:429
 msgid ""
 "When enabled, all active SSH sessions will be terminated immediately when "
 "stopping the server. When disabled, active sessions may remain open until "
@@ -17411,11 +17425,11 @@ msgstr ""
 "启用后，停止服务器时将立即终止所有活跃的 SSH 会话。禁用后，活跃会话可能保持打"
 "开状态，直到客户端主动关闭。"
 
-#: plugins/SSH.koplugin/main.lua:393
+#: plugins/SSH.koplugin/main.lua:438
 msgid "Show SSH status in status bar"
 msgstr "在状态栏中显示 SSH 状态"
 
-#: plugins/SSH.koplugin/main.lua:410
+#: plugins/SSH.koplugin/main.lua:455
 msgid "Toggle SSH server"
 msgstr "开/关 SSH 服务器"
 
